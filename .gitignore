@@ -1,0 +1,12 @@
+**/.env
+.env
+**/venv/
+venv/
+**/__pycache__/
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+get-pip.py
+**/get-pip.py
+**/*.pdf

@@ -1,0 +1,7 @@
+nql - english ques asked by user
+schema injection -  
+prompt builder -  schema + prompt 
+generate sql 
+hit our db
+then fetch all the data
+llm ans to 
